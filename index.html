@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Stats preview card component</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+  <div class="lg:h-screen h-auto flex justify-center items-center bg-slate-950">
+    <article class="w-[75%] m-10 lg:m-0 grid lg:grid-cols-[55%_45%] grid-cols-1 lg:grid-rows-none grid-rows-[30%_70%]">
+      <div class="p-10 lg:p-20 flex flex-col gap-5 bg-slate-900 lg:order-first order-last lg:rounded-ss-2xl lg:rounded-es-2xl rounded-es-2xl rounded-ee-2xl">
+        <h1 class="text-4xl font-bold text-white w-full lg:w-[75%] lg:text-start text-center">Get <strong class="text-purple-700">insights</strong> that help your business grow.</h1>
+        <p class="text-slate-400 w-full lg:w-[70%] lg:text-start text-center">Discover the benefits of data analytics and make better decisions regarding revenue, customer experience, and overall efficiency.</p>
+        <div class="my-auto flex justify-between w-full items-center lg:w-[70%] flex-col lg:flex-row gap-5 lg:gap-0">
+          <span class="flex flex-col text-slate-300 lg:text-start text-center text-sm uppercase"><strong class="text-white text-xl lowercase">10k+</strong>companies</span>
+          <span class="flex flex-col text-slate-300 lg:text-start text-center uppercase text-sm"><strong class="text-white text-xl">314</strong> templates</span>
+          <span class="flex flex-col text-slate-300 lg:text-start text-center uppercase text-sm"><strong class="text-white text-xl">12M+</strong> queries</span>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="absolute size-full bg-purple-700 opacity-50 rounded-se-2xl lg:rounded-ee-2xl rounded-ss-2xl lg:rounded-ss-none"></div>
+        <img class="hidden lg:block size-full rounded-se-2xl rounded-ee-2xl object-cover" src="images/image-header-desktop.jpg" alt="">
+        <img class="block lg:hidden size-full rounded-se-2xl rounded-ss-2xl object-cover" src="images/image-header-mobile.jpg"  alt="">
+      </div>
+    </article>
+  </div>
+</body>
+</html>
